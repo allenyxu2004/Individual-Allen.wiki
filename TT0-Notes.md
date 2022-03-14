@@ -26,6 +26,21 @@ public void swapToLowHighOrder(IntByReference i) {
 - OOP models complex things as reproducible, simple structures. 
 - Reusable, OOP classes can be used across programs by simply making an object. 
 - We have learned about many key aspects of OOP.
+- OO based matrix alteration
+```
+public String reverse() {
+        // outer loop starting at end row
+        StringBuilder output = new StringBuilder();
+        for (int i = matrix.length;  0 < i; i--) {
+            // inner loop for column
+            for (int j =  matrix[i-1].length; 0 < j; j--) {
+                output.append((matrix[i-1][j-1]==-1) ? " " : String.format("%x",matrix[i-1][j-1])).append(" ");
+            }
+            output.append("\n"); // new line
+        }
+        return output.toString();
+    }
+```
 
 
 
