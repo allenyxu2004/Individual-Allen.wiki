@@ -7,6 +7,16 @@
 ## Data Structure Algorithms
 - There are many algorithms for different purposes and they interact with different data structures. 
 - Think of algorithms as dynamic underlying pieces that interact with data structures. 
+- EX:
+'''
+public void swapToLowHighOrder(IntByReference i) {
+        if (this.value > i.value) {
+            int temp = this.value;
+            this.value = i.value;
+            i.value = temp;
+        }
+    }
+'''
 - Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. 
 - Good managed data structures and algorithms ensures well-optimized and efficient code.
 ## Paradigms
